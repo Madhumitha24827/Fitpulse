@@ -1,0 +1,140 @@
+.main {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+.main  body {
+    background-color: #000000;
+  }
+  
+.main  html {
+    scroll-behavior: smooth; 
+  }
+  
+  .main  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #000000; 
+  }
+  
+  .main  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  .main  .nav-link {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .main  .signup {
+    margin-left: auto;
+  }
+  
+
+  .main  .signbtn {
+    background-color: rgb(173, 162, 104);
+    color: whitesmoke;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    
+  }
+  
+  .main  .signbtn:hover {
+    background-color: #361907ee;
+  }
+  
+  .main  .signup a {
+    color: white;
+    font-family: Helvetica, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+
+  .main  .image {
+    position: relative;
+    text-align: center;
+    color: white;
+  }
+  
+  .main  .image .imagepic {
+    width: 100%;
+    height: auto; 
+    max-height: 100%; 
+    object-fit: cover;
+  }
+  
+  .main  .image .maintext {
+    position: absolute;
+    top: 40%;
+    right: 10%;
+    transform: translateY(-50%);
+    color: black;
+    text-align: center;
+  }
+  
+  .main  .maintext h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .main  .maintext p {
+    width: 500px;
+    font-size: 1.2rem;
+   
+  }
+  
+
+.main .about {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 50px;
+    background-color: black;
+    color: white;
+    gap: 20px; 
+  }
+  
+  .main  .abouttext {
+    max-width: 600px; 
+    flex: 1; 
+    padding-right: 20px; 
+  }
+  
+  .main  .abouttext h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .main .abouttext p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  
+  .main .aboutimg {
+    max-width: 600px; 
+    text-align: right; 
+  }
+  
+  .main .aboutimg img {
+    width: 100%;
+    height: 325px;
+    border-radius: 10px;
+  }

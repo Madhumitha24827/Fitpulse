@@ -1,0 +1,58 @@
+.mindful-exercises .mindful-exercises-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2f855a;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.mindful-exercises {
+  padding: 2rem;
+  background-color: #f0f2f5;
+}
+
+.mindful-exercises .exercise-item {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mindful-exercises .exercise-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.mindful-exercises .exercise-item h4 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.mindful-exercises .exercise-item p {
+  color: #666;
+}
+
+.mindful-exercises button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #2f855a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.mindful-exercises button:hover {
+  background-color: #276749;
+}
+
+.mindful-exercises video {
+  margin-top: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+

@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.settings-container {
+  max-width: 600px;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 2rem auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.settings-navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 27px;
+}
+
+.settings-menu-btn {
+  font-size: 27px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.settings-search-input {
+  width: 75%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.settings-title {
+  color: #333;
+  font-size: 29px;
+  font-weight: bold;
+  margin-bottom: 27px;
+}
+
+.settings-profile-section {
+  margin-bottom: 27px;
+}
+
+.settings-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background-color: #ddd;
+  margin: 0 auto;
+}
+
+.settings-username {
+  margin-top: 13px;
+  font-size: 19px;
+  color: #333;
+}
+
+.settings-profile-image {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #333;
+}
+
+.settings-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.settings-btn {
+  padding: 13px 18px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.settings-btn:hover {
+  background-color: #45a049;
+}
+
+.settings-view-profile-btn {
+  color: red;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 13px;
+}
+
+#goal-button {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: 0;
+  height: 40px;
+  width: 150px;
+  border-radius: 5px;
+  margin-top: 50px;
+}
+
+.settings-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.settings-btn {
+  padding: 14px 22px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.settings-btn:hover {
+  background-color: #45a049;
+}
+
+  
+  

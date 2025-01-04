@@ -1,0 +1,67 @@
+.affirmations-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    text-align: center;
+  }
+  
+  .affirmations-page h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #333;
+  }
+  
+  
+  .affirmations-page .card {
+    width: 50%;
+    max-width: 350px;
+    height: 250px; 
+    padding: 40px;
+    background-color: #dbeafe; 
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2); 
+    border-radius: 15px;
+    font-size: 1.4em;
+    color: #333;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    font-weight:bold;
+  }
+  
+  .affirmations-page .navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 300px; 
+    margin-top: 20px;
+  }
+  
+  .affirmations-page button {
+    font-size: 2.5em;
+    color: #2f855a;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .affirmations-page .back-button {
+    margin-top: 20px;
+    padding: 8px 16px;
+    background-color: #2f855a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+  .affirmations-page .back-button:hover {
+    background-color: #276749;
+  }
+
+  
+
+
+  

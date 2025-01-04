@@ -1,0 +1,114 @@
+.Wellness {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    height: 80vh;            
+    margin: 0;
+  }
+  
+  .wellness-container {
+    text-align: center;
+    background-color: #e0f0d9;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .wellness-container h2 {
+    color: #2f855a;
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .wellness-container .mood-section h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #333;
+  }
+  
+  .wellness-container .mood-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .wellness-container .mood-options span {
+    font-size: 32px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .wellness-container .mood-options span:hover {
+    transform: scale(1.1);
+  }
+  
+  .wellness-container .mood-options .selected {
+    border: 2px solid #2f855a;
+    border-radius: 50%;
+    padding: 5px;
+    background-color: #c6e6c3;
+  }
+  
+  .wellness-container .wellness-actions {
+    margin-top: 30px;
+  }
+  
+  .wellness-container .wellness-button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 12px;
+    font-size: 18px;
+    color: #2f855a;
+    background-color: #fff;
+    border: 2px solid #2f855a;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .wellness-container .wellness-button:hover {
+    background-color: #2f855a;
+    color: #fff;
+  }
+  
+  .wellness-container .mindful-exercises {
+    margin-top: 30px;
+    text-align: left;
+    padding: 10px;
+  }
+  
+  .wellness-container .mindful-exercises h3 {
+    font-size: 20px;
+    color: #2f855a;
+  }
+  
+  .exercise-item {
+    margin-bottom: 20px;
+  }
+  
+  .exercise-item h4 {
+    font-size: 18px;
+    color: #2f855a;
+  }
+  
+  .exercise-item p {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .exercise-item a {
+    color: #2f855a;
+    font-weight: bold;
+    text-decoration: underline;
+  }
+  
+  .exercise-item a:hover {
+    color: #2a6e4e;
+  }
+  
